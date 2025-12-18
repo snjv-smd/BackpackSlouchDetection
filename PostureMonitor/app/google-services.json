@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "91211662680",
+    "project_id": "posturemonitor-ca681",
+    "storage_bucket": "posturemonitor-ca681.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91211662680:android:b8ff9432c0d09999fed12d",
+        "android_client_info": {
+          "package_name": "com.example.posturemonitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtPuUij9mCtFBbCn5GMqJJIscftsL3b8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
